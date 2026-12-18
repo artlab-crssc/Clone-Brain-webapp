@@ -1,0 +1,8 @@
+{
+  "name": "複製大腦計劃Web",
+  "description": "AAC 數碼分身 – 廣東話溝通輔助與複製大腦計劃",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
